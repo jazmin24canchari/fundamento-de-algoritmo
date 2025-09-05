@@ -1,0 +1,29 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36310.24 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "semana 1", "semana 1\semana 1.csproj", "{63F09EE2-300D-4129-97D8-55282398B985}"
+EndProject
+Project("{888888A0-9F3D-457C-B088-3A5042F75D52}") = "tareas", "tareas\tareas.pyproj", "{DCF6F5AE-3522-4A9F-AB11-E8791EA15D73}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{63F09EE2-300D-4129-97D8-55282398B985}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{63F09EE2-300D-4129-97D8-55282398B985}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{63F09EE2-300D-4129-97D8-55282398B985}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{63F09EE2-300D-4129-97D8-55282398B985}.Release|Any CPU.Build.0 = Release|Any CPU
+		{DCF6F5AE-3522-4A9F-AB11-E8791EA15D73}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{DCF6F5AE-3522-4A9F-AB11-E8791EA15D73}.Release|Any CPU.ActiveCfg = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {5CE12104-C21D-4FFE-B5EF-22E82551A11D}
+	EndGlobalSection
+EndGlobal
